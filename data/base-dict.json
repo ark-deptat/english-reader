@@ -1,0 +1,495 @@
+[
+  {
+    "word": "build",
+    "forms": [
+      "builds",
+      "built",
+      "building"
+    ],
+    "transcription": "/bɪld/",
+    "translation": "строить, создавать, формировать",
+    "examples": [
+      {
+        "en": "Small daily habits build strong skills.",
+        "ru": "Маленькие ежедневные привычки формируют сильные навыки."
+      }
+    ]
+  },
+  {
+    "word": "real",
+    "forms": [
+      "really"
+    ],
+    "transcription": "/rɪəl/",
+    "translation": "реальный, настоящий",
+    "examples": [
+      {
+        "en": "Focus on real results.",
+        "ru": "Сфокусируйся на реальных результатах."
+      }
+    ]
+  },
+  {
+    "word": "project",
+    "forms": [
+      "projects",
+      "projected",
+      "projecting"
+    ],
+    "transcription": "/ˈprɒdʒ.ekt/",
+    "translation": "проект",
+    "examples": [
+      {
+        "en": "Ship the project tonight.",
+        "ru": "Выкати проект сегодня вечером."
+      }
+    ]
+  },
+  {
+    "word": "work",
+    "forms": [
+      "works",
+      "worked",
+      "working"
+    ],
+    "transcription": "/wɜːk/",
+    "translation": "работать, срабатывать; работа",
+    "examples": [
+      {
+        "en": "This approach works better.",
+        "ru": "Этот подход работает лучше."
+      }
+    ]
+  },
+  {
+    "word": "good",
+    "forms": [
+      "better",
+      "best"
+    ],
+    "transcription": "/ɡʊd/",
+    "translation": "хороший (better — лучше, best — лучший)",
+    "examples": [
+      {
+        "en": "Done is better than perfect.",
+        "ru": "Сделанное лучше идеального."
+      }
+    ]
+  },
+  {
+    "word": "than",
+    "forms": [],
+    "transcription": "/ðæn/",
+    "translation": "чем (в сравнениях)",
+    "examples": [
+      {
+        "en": "Action is better than endless planning.",
+        "ru": "Действие лучше бесконечного планирования."
+      }
+    ]
+  },
+  {
+    "word": "endless",
+    "forms": [
+      "endlessly"
+    ],
+    "transcription": "/ˈend.ləs/",
+    "translation": "бесконечный",
+    "examples": [
+      {
+        "en": "Stop endless planning.",
+        "ru": "Хватит бесконечного планирования."
+      }
+    ]
+  },
+  {
+    "word": "plan",
+    "forms": [
+      "plans",
+      "planned",
+      "planning"
+    ],
+    "transcription": "/plæn/",
+    "translation": "планировать; план",
+    "examples": [
+      {
+        "en": "We have a simple plan.",
+        "ru": "У нас простой план."
+      }
+    ]
+  },
+  {
+    "word": "yesterday",
+    "forms": [],
+    "transcription": "/ˈjes.tə.deɪ/",
+    "translation": "вчера",
+    "examples": [
+      {
+        "en": "Yesterday I finished the prototype.",
+        "ru": "Вчера я закончил прототип."
+      }
+    ]
+  },
+  {
+    "word": "go",
+    "forms": [
+      "goes",
+      "went",
+      "gone",
+      "going"
+    ],
+    "transcription": "/ɡəʊ/",
+    "translation": "идти, ехать, выходить",
+    "examples": [
+      {
+        "en": "Yesterday I went outside.",
+        "ru": "Вчера я вышел на улицу."
+      }
+    ]
+  },
+  {
+    "word": "outside",
+    "forms": [],
+    "transcription": "/ˌaʊtˈsaɪd/",
+    "translation": "снаружи, на улице",
+    "examples": [
+      {
+        "en": "It is cold outside.",
+        "ru": "На улице холодно."
+      }
+    ]
+  },
+  {
+    "word": "run",
+    "forms": [
+      "runs",
+      "ran",
+      "running"
+    ],
+    "transcription": "/rʌn/",
+    "translation": "бежать, запускать",
+    "examples": [
+      {
+        "en": "He ran three kilometers.",
+        "ru": "Он пробежал три километра."
+      }
+    ]
+  },
+  {
+    "word": "three",
+    "forms": [],
+    "transcription": "/θriː/",
+    "translation": "три",
+    "examples": [
+      {
+        "en": "We need three more cables.",
+        "ru": "Нам нужно ещё три кабеля."
+      }
+    ]
+  },
+  {
+    "word": "kilometer",
+    "forms": [
+      "kilometers",
+      "kilometre",
+      "kilometres"
+    ],
+    "transcription": "/kɪˈlɒm.ɪ.tər/",
+    "translation": "километр",
+    "examples": [
+      {
+        "en": "The station is two kilometers away.",
+        "ru": "Станция в двух километрах отсюда."
+      }
+    ]
+  },
+  {
+    "word": "keep",
+    "forms": [
+      "keeps",
+      "kept",
+      "keeping"
+    ],
+    "transcription": "/kiːp/",
+    "translation": "держать, сохранять, продолжать",
+    "examples": [
+      {
+        "en": "Keep your focus sharp.",
+        "ru": "Держи фокус острым."
+      }
+    ]
+  },
+  {
+    "word": "focus",
+    "forms": [
+      "focuses",
+      "focused",
+      "focusing"
+    ],
+    "transcription": "/ˈfəʊ.kəs/",
+    "translation": "фокус, концентрация; фокусироваться",
+    "examples": [
+      {
+        "en": "Do not lose focus.",
+        "ru": "Не теряй концентрацию."
+      }
+    ]
+  },
+  {
+    "word": "sharp",
+    "forms": [
+      "sharper",
+      "sharpest"
+    ],
+    "transcription": "/ʃɑːp/",
+    "translation": "острый, четкий, ясный",
+    "examples": [
+      {
+        "en": "A sharp mind solves problems faster.",
+        "ru": "Ясный ум решает задачи быстрее."
+      }
+    ]
+  },
+  {
+    "word": "small",
+    "forms": [
+      "smaller",
+      "smallest"
+    ],
+    "transcription": "/smɔːl/",
+    "translation": "маленький, небольшой",
+    "examples": [
+      {
+        "en": "Start with a small step.",
+        "ru": "Начни с маленького шага."
+      }
+    ]
+  },
+  {
+    "word": "daily",
+    "forms": [],
+    "transcription": "/ˈdeɪ.li/",
+    "translation": "ежедневный, ежедневно",
+    "examples": [
+      {
+        "en": "Read twenty minutes daily.",
+        "ru": "Читай по двадцать минут ежедневно."
+      }
+    ]
+  },
+  {
+    "word": "habit",
+    "forms": [
+      "habits"
+    ],
+    "transcription": "/ˈhæb.ɪt/",
+    "translation": "привычка",
+    "examples": [
+      {
+        "en": "Reading in English is a useful habit.",
+        "ru": "Чтение на английском — полезная привычка."
+      }
+    ]
+  },
+  {
+    "word": "strong",
+    "forms": [
+      "stronger",
+      "strongest"
+    ],
+    "transcription": "/strɒŋ/",
+    "translation": "сильный, крепкий",
+    "examples": [
+      {
+        "en": "You need strong fundamentals.",
+        "ru": "Тебе нужна сильная база."
+      }
+    ]
+  },
+  {
+    "word": "skill",
+    "forms": [
+      "skills"
+    ],
+    "transcription": "/skɪl/",
+    "translation": "навык, умение",
+    "examples": [
+      {
+        "en": "Vocabulary is a trainable skill.",
+        "ru": "Словарный запас — тренируемый навык."
+      }
+    ]
+  },
+  {
+    "word": "over",
+    "forms": [],
+    "transcription": "/ˈəʊ.vər/",
+    "translation": "в течение, со (временем); над, через",
+    "examples": [
+      {
+        "en": "Over time it becomes automatic.",
+        "ru": "Со временем это становится автоматическим."
+      }
+    ]
+  },
+  {
+    "word": "time",
+    "forms": [
+      "times"
+    ],
+    "transcription": "/taɪm/",
+    "translation": "время; раз",
+    "examples": [
+      {
+        "en": "Save your time for real work.",
+        "ru": "Береги время для реальной работы."
+      }
+    ]
+  },
+  {
+    "word": "tap",
+    "forms": [
+      "taps",
+      "tapped",
+      "tapping"
+    ],
+    "transcription": "/tæp/",
+    "translation": "нажимать, касаться",
+    "examples": [
+      {
+        "en": "Tap any word to translate it.",
+        "ru": "Нажми на любое слово, чтобы перевести его."
+      }
+    ]
+  },
+  {
+    "word": "any",
+    "forms": [],
+    "transcription": "/ˈen.i/",
+    "translation": "любой, какой-нибудь",
+    "examples": [
+      {
+        "en": "Open any text you want.",
+        "ru": "Открой любой текст, какой хочешь."
+      }
+    ]
+  },
+  {
+    "word": "word",
+    "forms": [
+      "words"
+    ],
+    "transcription": "/wɜːd/",
+    "translation": "слово",
+    "examples": [
+      {
+        "en": "Learn words in real context.",
+        "ru": "Учи слова в реальном контексте."
+      }
+    ]
+  },
+  {
+    "word": "see",
+    "forms": [
+      "sees",
+      "saw",
+      "seen",
+      "seeing"
+    ],
+    "transcription": "/siː/",
+    "translation": "видеть, понимать, смотреть",
+    "examples": [
+      {
+        "en": "I saw the bug right away.",
+        "ru": "Я сразу увидел баг."
+      }
+    ]
+  },
+  {
+    "word": "meaning",
+    "forms": [
+      "meanings"
+    ],
+    "transcription": "/ˈmiː.nɪŋ/",
+    "translation": "значение, смысл",
+    "examples": [
+      {
+        "en": "Check the meaning in context.",
+        "ru": "Проверь значение в контексте."
+      }
+    ]
+  },
+  {
+    "word": "switch",
+    "forms": [
+      "switches",
+      "switched",
+      "switching"
+    ],
+    "transcription": "/swɪtʃ/",
+    "translation": "переключать; переключатель",
+    "examples": [
+      {
+        "en": "Switch the mode at the top.",
+        "ru": "Переключи режим наверху."
+      }
+    ]
+  },
+  {
+    "word": "mode",
+    "forms": [
+      "modes"
+    ],
+    "transcription": "/məʊd/",
+    "translation": "режим",
+    "examples": [
+      {
+        "en": "Word mode uses your dictionary.",
+        "ru": "Режим слова использует твой словарь."
+      }
+    ]
+  },
+  {
+    "word": "read",
+    "forms": [
+      "reads",
+      "reading"
+    ],
+    "transcription": "/riːd/",
+    "translation": "читать",
+    "examples": [
+      {
+        "en": "Read without constant translation.",
+        "ru": "Читай без постоянного перевода."
+      }
+    ]
+  },
+  {
+    "word": "full",
+    "forms": [
+      "fully"
+    ],
+    "transcription": "/fʊl/",
+    "translation": "полный, целый",
+    "examples": [
+      {
+        "en": "Check the full sentence translation.",
+        "ru": "Проверь полный перевод предложения."
+      }
+    ]
+  },
+  {
+    "word": "translation",
+    "forms": [
+      "translations"
+    ],
+    "transcription": "/trænzˈleɪ.ʃən/",
+    "translation": "перевод",
+    "examples": [
+      {
+        "en": "The translation is hidden by default.",
+        "ru": "Перевод скрыт по умолчанию."
+      }
+    ]
+  }
+]

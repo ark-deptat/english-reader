@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Reader" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#11111b" />
+  <title>English Reader</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="topbar-title" id="topbar-title">Читалка</div>
+      <div class="mode-switch" id="mode-switch">
+        <button class="mode-btn active" type="button" data-mode="word">Слово</button>
+        <button class="mode-btn" type="button" data-mode="sentence">Предложение</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- ЭКРАН 1: ЧИТАЛКА -->
+      <section id="view-reader" class="view active">
+        <div id="reader-meta" class="reader-meta"></div>
+        <article id="reader-content" class="reader-content"></article>
+      </section>
+
+      <!-- ЭКРАН 2: КАРТОЧКИ SM-2 -->
+      <section id="view-cards" class="view">
+        <div id="cards-root" class="cards-root"></div>
+      </section>
+
+      <!-- ЭКРАН 3: ТЕКСТЫ -->
+      <section id="view-texts" class="view">
+        <div class="panel">
+          <div class="panel-row">
+            <h2>Мои тексты</h2>
+            <label class="btn btn-primary file-btn">
+              Загрузить JSON
+              <input type="file" id="text-file-input" accept=".json,application/json" hidden />
+            </label>
+          </div>
+          <div id="texts-list" class="list"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Вставить текст вручную</h2>
+          <p class="hint">Формат: <code>English sentence | Русский перевод</code> (по одному предложению на строку, пустая строка = новый абзац) или просто английский текст.</p>
+          <input id="manual-title" class="input" type="text" placeholder="Название текста" />
+          <textarea id="manual-body" class="textarea" rows="6" placeholder="I went home. | Я пошел домой."></textarea>
+          <button id="manual-save-btn" type="button" class="btn btn-primary full">Сохранить и открыть</button>
+        </div>
+      </section>
+
+      <!-- ЭКРАН 4: СЛОВАРЬ И БЭКАП -->
+      <section id="view-dict" class="view">
+        <div class="panel">
+          <div class="panel-row">
+            <h2>Словарь (<span id="dict-count">0</span>)</h2>
+            <button id="dict-add-btn" type="button" class="btn btn-primary">+ Слово</button>
+          </div>
+          <input id="dict-search" class="input" type="search" placeholder="Поиск по слову, форме или переводу..." />
+          <div class="filter-row" id="dict-filters">
+            <button class="chip active" type="button" data-filter="all">Все</button>
+            <button class="chip" type="button" data-filter="learning">Учу+</button>
+            <button class="chip" type="button" data-filter="known">Знаю</button>
+          </div>
+          <div id="dict-list" class="list"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Импорт и бэкап</h2>
+          <p class="hint">Словарь независим от текстов. Поддерживается импорт словаря в <code>.json</code> и <code>.xml</code>. Делай бэкап в «Файлы» на iPhone, чтобы не потерять прогресс.</p>
+          <div class="btn-grid">
+            <label class="btn file-btn">
+              Импорт словаря (JSON / XML)
+              <input type="file" id="dict-file-input" accept=".json,.xml,application/json,application/xml,text/xml" hidden />
+            </label>
+            <button id="backup-export-btn" type="button" class="btn">Экспорт всей базы (JSON)</button>
+            <label class="btn file-btn">
+              Восстановить из бэкапа
+              <input type="file" id="backup-file-input" accept=".json,application/json" hidden />
+            </label>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- НИЖНЯЯ НАВИГАЦИЯ -->
+    <nav class="tabbar">
+      <button class="tab active" type="button" data-tab="reader">Читать</button>
+      <button class="tab" type="button" data-tab="cards">Карточки <span id="due-badge" class="badge hidden">0</span></button>
+      <button class="tab" type="button" data-tab="texts">Тексты</button>
+      <button class="tab" type="button" data-tab="dict">Словарь</button>
+    </nav>
+  </div>
+
+  <!-- НИЖНЯЯ ШТОРКА ПЕРЕВОДА / РЕДАКТИРОВАНИЯ -->
+  <div id="sheet-backdrop" class="sheet-backdrop hidden"></div>
+  <div id="sheet" class="sheet hidden">
+    <div class="sheet-handle"></div>
+    <div id="sheet-body" class="sheet-body"></div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
